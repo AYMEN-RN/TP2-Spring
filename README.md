@@ -114,15 +114,11 @@ web_app/                          # Additional web resources
 - ✅ Session Management
 
 ## Screenshots
+![Screenshot1](screenshots/login.png)
+![Screenshot2](screenshots/products.png)
+![Screenshot3](screenshots/form.png)
+![Screenshot4](screenshots/confirm.png)
 
-*Application screenshots demonstrating key features such as login page, product listing, search functionality, and admin dashboard are located in the `screenshots/` directory.*
-
-## Project Statistics
-
-- **Total Commits**: 13
-- **Build Status**: ✅ Success
-- **Author**: Aymen Riani
-- **Email**: aymenriani001@gmail.com
 
 ## Contributing
 
